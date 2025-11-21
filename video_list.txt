@@ -1,0 +1,27 @@
+# AI Agents YouTube Videos - Curated List (Industry Trends & Impact Focus)
+# Format: YouTube_URL
+
+# Y Combinator - Vertical AI Agents Industry Impact
+https://www.youtube.com/watch?v=ASABxNenD_U
+
+# Andrej Karpathy - Industry Perspective on LLMs and Agents
+https://www.youtube.com/watch?v=EWvNQjAaOHw
+https://www.youtube.com/watch?v=7xTGNNLPyMI
+
+# Sequoia Capital - AI Ascent 2024 Industry Opening
+https://www.youtube.com/watch?v=TDPqt7ONUCY
+
+# Lex Fridman - Anthropic CEO on Claude and AI Agents
+https://www.youtube.com/watch?v=ugvHCXCOmm4
+
+# OpenAI - Reasoning and Planning in AI (Noam Brown)
+https://www.youtube.com/watch?v=eaAonE58sLU
+
+# Sam Altman - The Possibilities of AI (Stanford)
+https://www.youtube.com/watch?v=GLKoDkbS1Cg
+
+# Andrej Karpathy - Intro to LLMs (Foundational Context)
+https://www.youtube.com/watch?v=zjkBMFhNj_g
+
+# Databricks - Generative AI Engineering
+https://www.youtube.com/watch?v=6ukQKcFOow8
